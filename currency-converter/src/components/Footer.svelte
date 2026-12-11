@@ -17,6 +17,11 @@
       {texts.sourceCode}
     </a>
   </p>
+  <p>
+    {texts.flags}:
+    <a href="https://openmoji.org" target="_blank" rel="noopener noreferrer">OpenMoji</a>,
+    <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>
+  </p>
 </footer>
 
 <style>

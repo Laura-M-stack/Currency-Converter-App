@@ -90,6 +90,8 @@ export type UiTexts = {
   themeToDark: string;
   themeToLight: string;
   sourceCode: string;
+  /** Label before the OpenMoji credit in the footer (the flag images' license asks for attribution). */
+  flags: string;
 };
 
 export const TRANSLATIONS: Record<Lang, UiTexts> = {
@@ -117,6 +119,7 @@ export const TRANSLATIONS: Record<Lang, UiTexts> = {
     themeToDark: 'Switch to dark mode',
     themeToLight: 'Switch to light mode',
     sourceCode: 'Source code',
+    flags: 'Flags',
   },
   es: {
     title: 'Conversor de monedas',
@@ -142,6 +145,7 @@ export const TRANSLATIONS: Record<Lang, UiTexts> = {
     themeToDark: 'Cambiar a modo oscuro',
     themeToLight: 'Cambiar a modo claro',
     sourceCode: 'Código fuente',
+    flags: 'Banderas',
   },
   fr: {
     title: 'Convertisseur de devises',
@@ -167,6 +171,7 @@ export const TRANSLATIONS: Record<Lang, UiTexts> = {
     themeToDark: 'Passer en mode sombre',
     themeToLight: 'Passer en mode clair',
     sourceCode: 'Code source',
+    flags: 'Drapeaux',
   },
   de: {
     title: 'Währungsrechner',
@@ -192,6 +197,7 @@ export const TRANSLATIONS: Record<Lang, UiTexts> = {
     themeToDark: 'Zum dunklen Modus wechseln',
     themeToLight: 'Zum hellen Modus wechseln',
     sourceCode: 'Quellcode',
+    flags: 'Flaggen',
   },
   pt: {
     title: 'Conversor de moedas',
@@ -217,6 +223,7 @@ export const TRANSLATIONS: Record<Lang, UiTexts> = {
     themeToDark: 'Mudar para o modo escuro',
     themeToLight: 'Mudar para o modo claro',
     sourceCode: 'Código-fonte',
+    flags: 'Bandeiras',
   },
   it: {
     title: 'Convertitore di valuta',
@@ -242,6 +249,7 @@ export const TRANSLATIONS: Record<Lang, UiTexts> = {
     themeToDark: 'Passa alla modalità scura',
     themeToLight: 'Passa alla modalità chiara',
     sourceCode: 'Codice sorgente',
+    flags: 'Bandiere',
   },
 };
 
