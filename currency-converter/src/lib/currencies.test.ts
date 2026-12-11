@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { currencyName, filterCurrencies, flagCountry, flagUrl, sortCurrencies } from './currencies';
+import { POPULAR_CURRENCIES, currencyName, filterCurrencies, flagCountry, flagUrl, sortCurrencies } from './currencies';
 
 describe('flagCountry', () => {
   it('maps currency codes to countries', () => {
@@ -14,6 +14,19 @@ describe('flagCountry', () => {
     expect(flagCountry('usd')).toBeNull();
     expect(flagCountry('')).toBeNull();
     expect(flagUrl('XOF')).toBeNull();
+  });
+
+  it('serves flags from the app itself, never from a CDN', () => {
+    expect(flagUrl('ARS')).toBe(`${import.meta.env.BASE_URL}flags/AR.svg`);
+    expect(flagUrl('EUR')).toMatch(/\/flags\/EU\.svg$/);
+  });
+
+  it('has a flag file for every popular currency', () => {
+    const files = Object.keys(import.meta.glob('../../public/flags/*.svg'));
+    for (const code of POPULAR_CURRENCIES) {
+      const country = flagCountry(code);
+      if (country) expect(files, code).toContain(`../../public/flags/${country}.svg`);
+    }
   });
 });
 

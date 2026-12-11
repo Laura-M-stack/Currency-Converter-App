@@ -6,7 +6,9 @@ export const POPULAR_CURRENCIES = [
 /** Used until the first API response arrives. */
 export const FALLBACK_CURRENCIES: string[] = [...POPULAR_CURRENCIES];
 
-const FLAG_BASE = 'https://cdn.jsdelivr.net/npm/country-flag-emoji-json@2.0.0/dist/images/';
+// Flags are served from the app itself (public/flags/), so they never depend on a CDN.
+// BASE_URL keeps the path right under the GitHub Pages subfolder.
+const FLAG_BASE = `${import.meta.env.BASE_URL}flags/`;
 
 /**
  * Most ISO 4217 codes start with the ISO 3166 country code (ARS → AR).
