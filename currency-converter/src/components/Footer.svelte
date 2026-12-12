@@ -11,7 +11,7 @@
 <footer class="footer">
   <p>{texts.source}</p>
   <p>
-    © {year} Laura Moyano ·
+    © {year} <a href="https://laura-moyano-web.pages.dev/?utm_source=demo&amp;utm_medium=pie&amp;utm_campaign=conversor-de-monedas" target="_blank" rel="noopener noreferrer">Laura Moyano</a> ·
     <a href="https://github.com/Laura-M-stack/Currency-Converter-App" target="_blank" rel="noopener noreferrer">
       <Icon name="github" size={14} />
       {texts.sourceCode}
