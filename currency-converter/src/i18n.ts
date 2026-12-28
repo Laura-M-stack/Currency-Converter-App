@@ -130,7 +130,7 @@ export const TRANSLATIONS: Record<Lang, UiTexts> = {
     searchPlaceholder: 'Buscar moneda o código',
     noResults: 'Ninguna moneda coincide con “{q}”.',
     updated: 'Actualizado {time}',
-    source: 'Tasas de open.er-api.com, se actualizan una vez al día.',
+    source: 'Tasas de open.er-api.com, actualizadas una vez al día.',
     loading: 'Cargando tasas…',
     numberFormat: 'Formato de números',
     automatic: 'Automático ({locale})',
